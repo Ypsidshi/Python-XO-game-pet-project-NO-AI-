@@ -1,0 +1,67 @@
+ver: 0.1
+
+Description:
+It is a X0-game
+
+Solve of problem:
+- 2 players
+- only 1 win (don`t save the result of wins)
+- if we have XXX - one of the players is winning
+- X player - first player (always)
+
+Code solve:
+
+- Use OOP:
+We have class "Player" with field "sign" and "score" field
+- sign is the sign between X and 0
+- score is a score that count how many X or 0 player have
+
+For example:
+If Player1 have XX - the score will be 2
+Or, if Player2 have 0 - the will be 1
+And, it the score = 3, then player with this score win, and game will be end
+
+After this, we have classes, that inherit from class - "Player":
+1. Player 1
+2. Player 2
+
+---------------------------------------------
+For counting score i will use lists and matrix
+
+The game field will be look like this:
+            [[-, -, -],
+            [-, -, -],
+            [-, -, -]]
+
+When game starts, Player see the field (so, we need a loops for print field),
+and game offer Player to choose a cell
+The Player choose a cell, field updated, and choose will be switch to Player 2
+
+Example of the game:
+
+Console:
+Hello, Players!
+X0-game
+
+Turn of Player1
+Your sign is - X
+
+Field:
+        | - | - | - |
+        | - | - | - |
+        | - | - | - |
+
+Choose the cell, please!
+
+menu:
+1. Choose the cell
+2. exit
+
+Player 1:
+variant 1
+
+Console:
+Enter the cell in matrix format [0][0] - [3][3]
+
+
+
